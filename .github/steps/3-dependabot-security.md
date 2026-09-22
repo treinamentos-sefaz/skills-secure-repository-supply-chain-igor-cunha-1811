@@ -1,20 +1,20 @@
-## Step 3: Enable and trigger Dependabot security updates
+## Passo 3: Habilitar e disparar os security updates do Dependabot
 
-_Nice work enabling, viewing, and creating Dependabot alerts :sparkles:_
+_Bom trabalho habilitando, visualizando e criando alertas do Dependabot :sparkles:_
 
-Enabling Dependabot alerts on our repository was a great step toward improving our code security, but we still had to manually select an alert and then manually select the option to create the pull request. It would be nice to further improve the automation and maintenance of our dependencies! Well, with Dependabot security updates, we can do just that.
+Habilitar os alertas do Dependabot no nosso repositório foi um ótimo passo para melhorar a segurança do código, mas ainda precisávamos selecionar manualmente um alerta e depois escolher manualmente a opção de criar o pull request. Seria ótimo ampliar ainda mais a automação e a manutenção das nossas dependências! Pois bem, com os security updates do Dependabot, podemos fazer exatamente isso.
 
-**What are Dependabot security updates?**
+**O que são os security updates do Dependabot?**
 
-When this feature is enabled, Dependabot detects *and* fixes vulnerable dependencies for you by opening pull requests automatically to resolve Dependabot alerts.
+Quando esse recurso está habilitado, o Dependabot detecta *e* corrige dependências vulneráveis para você, abrindo pull requests automaticamente para resolver os alertas do Dependabot.
 
-We manually created a pull request to fix the "Prototype Pollution in minimist" alert, but let's enable Dependabot security updates to automate this process for future alerts!
+Nós criamos manualmente um pull request para corrigir o alerta "Prototype Pollution in minimist", mas vamos habilitar os security updates do Dependabot para automatizar esse processo em alertas futuros!
 
-### :keyboard: Activity 3.1: Enable and trigger Dependabot security updates
+### :keyboard: Atividade 3.1: Habilitar e disparar os security updates do Dependabot
 
-1. Navigate to the **Settings** tab and select **Advanced Security**.
-1. Enable **Dependabot security updates**. You may need to wait 30-60 seconds before you see any new pull requests.
-1. Navigate to the **Pull requests** repository tab to view the what Dependabot has found.
-1. Find the new pull request that requests to patch the **axios** dependency.
-1. Review and merge the pull request.
-1. With the pull request merged, Mona should already be busy checking your work. Give her a moment and keep watch in the comments. You will see her respond with progress info and the next lesson.
+1. Navegue até a aba **Settings** e selecione **Advanced Security**.
+1. Habilite os **Dependabot security updates**. Pode ser necessário aguardar de 30 a 60 segundos antes de ver novos pull requests.
+1. Navegue até a aba **Pull requests** do repositório para ver o que o Dependabot encontrou.
+1. Encontre o novo pull request que solicita a correção da dependência **axios**.
+1. Revise e faça o merge do pull request.
+1. Com o pull request mesclado, a Mona já deve estar verificando seu trabalho. Dê um momento a ela e fique de olho nos comentários. Você a verá responder com informações de progresso e a próxima lição.

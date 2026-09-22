@@ -1,47 +1,47 @@
-# Secure your repository's supply chain
+# Proteja a cadeia de suprimentos do seu repositório
 
-_Secure your supply chain, understand dependencies in your environment, know about vulnerabilities in those dependencies and patch them._
+_Proteja sua cadeia de suprimentos, entenda as dependências do seu ambiente, saiba quais vulnerabilidades existem nelas e corrija-as._
 
-## Welcome
+## Boas-vindas
 
-GitHub helps you secure your supply chain, from understanding the dependencies in your environment, to knowing about vulnerabilities in those dependencies and patching them.
+O GitHub ajuda você a proteger sua cadeia de suprimentos: desde entender as dependências do seu ambiente até conhecer as vulnerabilidades dessas dependências e corrigi-las.
 
-- **Who this is for**: Developers, DevOps Engineers, Site Reliability Engineers, Security experts
-- **What you'll learn**: How to view repository dependencies, view Dependabot alerts, and enable Dependabot security and version updates
-- **What you'll build**: Repository dependencies, Dependabot alerts, pull requests to fix dependencies and version updates
-- **Prerequisites**: None
-- **Timing**: This exercise can be completed in under an hour
+- **Para quem é este exercício**: Pessoas desenvolvedoras, engenheiras de DevOps, Site Reliability Engineers e especialistas em segurança
+- **O que você vai aprender**: Como visualizar as dependências de um repositório, ver alertas do Dependabot e habilitar security updates e version updates do Dependabot
+- **O que você vai construir**: Dependências do repositório, alertas do Dependabot e pull requests para corrigir dependências e atualizar versões
+- **Pré-requisitos**: Nenhum
+- **Duração**: Este exercício pode ser concluído em menos de uma hora
 
-In this exercise, you will explore:
+Neste exercício, você vai explorar:
 
 1. Dependency graph
-2. Dependency alerts
-3. Dependency security updates
-4. Dependency versions updates
+2. Alertas de dependências
+3. Security updates de dependências
+4. Version updates de dependências
 
-### How to start this exercise
+### Como iniciar este exercício
 
-Simply copy the exercise to your account, then give your favorite Octocat (Mona) **about 20 seconds** to prepare the first lesson, then **refresh the page**.
+Basta copiar o exercício para a sua conta, dar à sua Octocat favorita (Mona) **cerca de 20 segundos** para preparar a primeira lição e depois **atualizar a página**.
 
-[![](https://img.shields.io/badge/Copy%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/new?template_owner=skills&template_name=secure-repository-supply-chain&owner=%40me&name=skills-secure-repository-supply-chain&description=Exercise:+Secure+your+Repository+Supply+Chain&visibility=public)
+[![](https://img.shields.io/badge/Copy%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/new?template_owner=dev-pods&template_name=skills-secure-repository-supply-chain&owner=%40me&name=skills-secure-repository-supply-chain&description=Exerc%C3%ADcio:+Proteja+a+Cadeia+de+Suprimentos+do+seu+Reposit%C3%B3rio&visibility=public)
 
 <details>
-<summary>Having trouble? 🤷</summary><br/>
+<summary>Está com problemas? 🤷</summary><br/>
 
-When copying the exercise, we recommend the following settings:
+Ao copiar o exercício, recomendamos as seguintes configurações:
 
-- For owner, choose your personal account or an organization to host the repository.
+- Em owner, escolha sua conta pessoal ou uma organização para hospedar o repositório.
 
-- We recommend creating a public repository, since private repositories will use Actions minutes.
+- Recomendamos criar um repositório público, pois repositórios privados consomem minutos do Actions.
 
-If the exercise isn't ready in 20 seconds, please check the [Actions](../../actions) tab.
+Se o exercício não estiver pronto em 20 segundos, verifique a aba [Actions](../../actions).
 
-- Check to see if a job is running. Sometimes it simply takes a bit longer.
+- Veja se há um job em execução. Às vezes simplesmente demora um pouco mais.
 
-- If the page shows a failed job, please submit an issue. Nice, you found a bug! 🐛
+- Se a página mostrar um job com falha, por favor abra uma issue. Muito bem, você encontrou um bug! 🐛
 
 </details>
 
 ---
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+&copy; 2025 GitHub &bull; [Código de Conduta](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [Licença MIT](https://gh.io/mit)

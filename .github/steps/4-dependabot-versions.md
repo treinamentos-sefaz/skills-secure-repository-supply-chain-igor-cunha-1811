@@ -1,26 +1,26 @@
-## Step 4: Enable and trigger Dependabot version updates
+## Passo 4: Habilitar e disparar os version updates do Dependabot
 
-_Nicely done!_ :partying_face:
+_Muito bem!_ :partying_face:
 
-You now have automated the process for Dependabot to alert you to vulnerabilities with your dependencies and to create pull requests to update them to secure versions! At this point, you only need to review the pull request and then merge it to stay on top of security problems with Dependencies.
+Agora você automatizou o processo para que o Dependabot te alerte sobre vulnerabilidades nas suas dependências e crie pull requests para atualizá-las para versões seguras! Neste ponto, basta revisar o pull request e fazer o merge para se manter em dia com problemas de segurança nas dependências.
 
 > [!NOTE]  
-> Did you notice that there were several pull requests suggested by Dependabot? You only merged the one related to the **axios** dependency, but the others disappeared from the **Pull requests** panel. That's because the upgrade of the axios dependency triggered changes of other transitive dependencies, that might be either removed or updated to other versions. Whenever there is a change in your dependency graph, Dependabot will automatically review the existing pull requests and close the ones that are no longer relevant. So don't merge everything at once, let Dependabot do the job for you! 
-<img width="955" alt="Screenshot showing that the axios PR was merged and that the 2 others were closed" src="../images/axios-pr-merged-others-closed.png" />
+> Você percebeu que havia vários pull requests sugeridos pelo Dependabot? Você fez o merge apenas daquele relacionado à dependência **axios**, mas os outros desapareceram do painel **Pull requests**. Isso acontece porque o upgrade da dependência axios disparou mudanças em outras dependências transitivas, que podem ter sido removidas ou atualizadas para outras versões. Sempre que houver uma mudança no seu dependency graph, o Dependabot revisa automaticamente os pull requests existentes e fecha aqueles que deixaram de ser relevantes. Então não faça merge de tudo de uma vez, deixe o Dependabot trabalhar por você! 
+<img width="955" alt="Captura de tela mostrando que o PR do axios foi mesclado e que os outros 2 foram fechados" src="../images/axios-pr-merged-others-closed.png" />
 
 
-The security updates feature helps automate the process to resolve alerts, but what about just keeping up-to-date with version updates? We can also automate pull request generation for updated versions of dependencies using the Dependabot version updates feature.
+O recurso de security updates ajuda a automatizar o processo de resolver alertas, mas e quanto a simplesmente manter as versões atualizadas? Também podemos automatizar a geração de pull requests para versões atualizadas de dependências usando o recurso de version updates do Dependabot.
 
-**What are Dependabot version updates?**: In addition to security alerts, Dependabot can also take the effort out of maintaining your dependencies. You can use it to ensure that your repository automatically keeps up with the latest releases of the packages and applications it depends on. Similar to security alerts, Dependabot will identify an outdated dependency and create a pull request to update the manifest to the latest version of the dependency.
+**O que são os version updates do Dependabot?**: Além dos alertas de segurança, o Dependabot também pode tirar o trabalho manual da manutenção das suas dependências. Você pode usá-lo para garantir que seu repositório acompanhe automaticamente os lançamentos mais recentes dos pacotes e aplicações dos quais depende. Assim como nos alertas de segurança, o Dependabot identifica uma dependência desatualizada e cria um pull request para atualizar o manifesto para a versão mais recente.
 
-Let's see how this works!
+Vamos ver como isso funciona!
 
-### :keyboard: Activity 4.1: Enable and trigger Dependabot version updates
+### :keyboard: Atividade 4.1: Habilitar e disparar os version updates do Dependabot
 
-1. Navigate to the **Settings** tab and select **Advanced Security**.
-1. Locate **Dependabot version updates** and click **Configure** to open a new file editor with pre-populated contents. The file is called `dependabot.yml`.
-1. Notice that the file is prepopulated to update the GitHub actions in the repository, the `github-actions` package ecosystem.
-1. Edit your `dependabot.yml` configuration file to include another entry. It should look like:
+1. Navegue até a aba **Settings** e selecione **Advanced Security**.
+1. Localize **Dependabot version updates** e clique em **Configure** para abrir um novo editor de arquivo com o conteúdo pré-preenchido. O arquivo se chama `dependabot.yml`.
+1. Note que o arquivo já vem preenchido para atualizar as GitHub Actions do repositório, o ecossistema de pacotes `github-actions`.
+1. Edite o arquivo de configuração `dependabot.yml` para incluir outra entrada. Ele deve ficar assim:
 
    ```yaml
    version: 2
@@ -35,12 +35,12 @@ Let's see how this works!
          interval: "weekly"
    ```
   
-   > 💡 **Tip:** While, you can edit and commit a file directly on github.com, you can also press the period key `.` to open a lightweight VS Code editor directly in browser.
+   > 💡 **Dica:** Embora você possa editar e commitar um arquivo diretamente no github.com, também é possível pressionar a tecla ponto `.` para abrir um editor leve do VS Code diretamente no navegador.
 
-1. Commit your changes directly to the `main` branch.
-1. With the configuration file updated, Mona should already be busy checking your work. Give her a moment and keep watch in the comments. You will see her respond with progress info and the next lesson.
+1. Commit suas alterações diretamente na branch `main`.
+1. Com o arquivo de configuração atualizado, a Mona já deve estar verificando seu trabalho. Dê um momento a ela e fique de olho nos comentários. Você a verá responder com informações de progresso e a próxima lição.
 
-You have now configured Dependabot version updates to run and check for updates as follows:
+Você acabou de configurar os version updates do Dependabot para executar e verificar atualizações da seguinte forma:
 
-- Check once a month for updates to GitHub Actions and create pull requests to update any that are out of date.
-- Check once a week for updates to .NET packages and create pull requests to update any that are out of date. By default, this check runs on a Monday, to run the check on a different day, see [schedule.day](https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#scheduleday).
+- Verificar uma vez por mês se há atualizações para GitHub Actions e criar pull requests para atualizar as que estiverem desatualizadas.
+- Verificar uma vez por semana se há atualizações para pacotes .NET e criar pull requests para atualizar os que estiverem desatualizados. Por padrão, essa verificação roda na segunda-feira; para executá-la em outro dia, veja [schedule.day](https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#scheduleday).

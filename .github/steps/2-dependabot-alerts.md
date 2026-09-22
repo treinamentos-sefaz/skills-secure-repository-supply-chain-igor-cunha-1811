@@ -1,47 +1,47 @@
-## Step 2: Enable and view Dependabot alerts
+## Passo 2: Habilitar e visualizar alertas do Dependabot
 
-_Nice work! :tada: You added and viewed a dependency using Dependency graph!_
+_Bom trabalho! :tada: Você adicionou e visualizou uma dependência usando o Dependency graph!_
 
-Given how many dependencies our repository uses, maintaining them needs to become an automated task. Keeping our code secure is a top priority, so the first thing we need to do is set up a way to be notified when a dependency we are using is vulnerable or malware. We can do this by enabling Dependabot alerts.
+Considerando a quantidade de dependências que nosso repositório usa, a manutenção delas precisa se tornar uma tarefa automatizada. Manter nosso código seguro é prioridade, então a primeira coisa a fazer é configurar uma forma de sermos notificados quando uma dependência que usamos for vulnerável ou for malware. Podemos fazer isso habilitando os alertas do Dependabot.
 
-**What are Dependabot alerts?**
+**O que são alertas do Dependabot?**
 
-Dependabot alerts tell you that your code depends on a package that is insecure. These Dependabot alerts reference the [GitHub Advisory Database](https://github.com/advisories), which contains a list of known security vulnerabilities and malware, grouped in two categories: **GitHub reviewed advisories** and **unreviewed advisories**.
+Os alertas do Dependabot informam que seu código depende de um pacote inseguro. Esses alertas referenciam o [GitHub Advisory Database](https://github.com/advisories), que contém uma lista de vulnerabilidades de segurança e malwares conhecidos, agrupados em duas categorias: **GitHub reviewed advisories** e **unreviewed advisories**.
 
-If your code depends on a package that has a security vulnerability, this can cause a range of problems for your project or the people who use it. You should upgrade to a secure version of the package as soon as possible. If your code uses malware, you need to replace the package with a secure alternative.
+Se o seu código depende de um pacote com uma vulnerabilidade de segurança, isso pode causar uma série de problemas para o seu projeto ou para quem o utiliza. Você deve atualizar para uma versão segura do pacote o quanto antes. Se o seu código usa malware, é preciso substituir o pacote por uma alternativa segura.
 
-Let's try this out with our newly added `follow-redirects` dependency!
+Vamos testar isso com a nossa recém-adicionada dependência `follow-redirects`!
 
-### :keyboard: Activity 2.1: View security advisories in the GitHub Advisory Database
+### :keyboard: Atividade 2.1: Visualizar advisories de segurança no GitHub Advisory Database
 
-1. Navigate to [GitHub Advisory Database](https://github.com/advisories).
-1. Type or paste `follow-redirects` into the advisory search box.
-1. Click on any of the advisories that were found to see more information.
-1. You'll see the packages, impact, patches, workaround, and references for the advisory.
+1. Navegue até o [GitHub Advisory Database](https://github.com/advisories).
+1. Digite ou cole `follow-redirects` na caixa de busca de advisories.
+1. Clique em qualquer um dos advisories encontrados para ver mais informações.
+1. Você verá os pacotes, o impacto, os patches, os workarounds e as referências do advisory.
 
-Notice the long list of advisories for our dependency! This can look scary but it's actually a good thing. It means that our dependency is actively being maintained and patches are being pushed to remove the vulnerability. If we had Dependabot alerts enabled, we could receive alerts when we need to update a dependency and act promptly to secure them.
+Repare na longa lista de advisories da nossa dependência! Isso pode parecer assustador, mas na verdade é algo bom. Significa que a dependência está sendo mantida ativamente e que patches estão sendo publicados para remover as vulnerabilidades. Se tivéssemos os alertas do Dependabot habilitados, receberíamos avisos quando fosse necessário atualizar uma dependência e poderíamos agir rapidamente para protegê-la.
 
-Let's enable Dependabot alerts on our repository!
+Vamos habilitar os alertas do Dependabot no nosso repositório!
 
-### :keyboard: Activity 2.2: Enable Dependabot alerts
+### :keyboard: Atividade 2.2: Habilitar alertas do Dependabot
 
-1. Navigate to the **Settings** tab.
-1. Display the settings for **Advanced Security**.
-1. **Enable** Dependabot alerts.
-1. **Wait about 60 seconds for Dependabot to check for alerts.**
-1. Navigate to the **Security** tab.
-1. Under "Vulnerability alerts" in the side bar, select **Dependabot** to view a list of the Dependabot alerts for the default branch.
+1. Navegue até a aba **Settings**.
+1. Exiba as configurações de **Advanced Security**.
+1. **Habilite** os alertas do Dependabot.
+1. **Aguarde cerca de 60 segundos para o Dependabot verificar os alertas.**
+1. Navegue até a aba **Security**.
+1. Em "Vulnerability alerts", na barra lateral, selecione **Dependabot** para ver a lista de alertas do Dependabot da branch padrão.
 
-Dependabot has alerted us to vulnerabilities in the dependencies that we use. We can also use Dependabot to help us address these vulnerabilities by creating pull requests to update the dependency to a safe version.
+O Dependabot nos alertou sobre vulnerabilidades nas dependências que usamos. Também podemos usar o Dependabot para nos ajudar a tratar essas vulnerabilidades, criando pull requests para atualizar a dependência para uma versão segura.
 
-Let's see how this would work by using Dependabot to create a pull request for one of the alerts!
+Vamos ver como isso funciona usando o Dependabot para criar um pull request a partir de um dos alertas!
 
-### :keyboard: Activity 2.3: Create a pull request based on a Dependabot alert
+### :keyboard: Atividade 2.3: Criar um pull request a partir de um alerta do Dependabot
 
-1. In the list of Dependabot alerts, click the "Prototype Pollution in minimist" to display more information.
-1. Click the **Create Dependabot security update** button to create a pull request to update the dependency. This could take up to 2 minutes.
-1. When the pull request is open, the alert page is updated to show a **Review security update** button.
-1. Click the **Review security update** button to display the pull request.
-   - You can view the pull request and **Files changed** tab to review the update.
-1. Navigate back to the **Conversation** tab and merge the pull request.
-1. With the pull request merged, Mona should already be busy checking your work. Give her a moment and keep watch in the comments. You will see her respond with progress info and the next lesson.
+1. Na lista de alertas do Dependabot, clique em "Prototype Pollution in minimist" para exibir mais informações.
+1. Clique no botão **Create Dependabot security update** para criar um pull request que atualiza a dependência. Isso pode levar até 2 minutos.
+1. Quando o pull request estiver aberto, a página do alerta é atualizada e passa a exibir o botão **Review security update**.
+1. Clique no botão **Review security update** para exibir o pull request.
+   - Você pode visualizar o pull request e a aba **Files changed** para revisar a atualização.
+1. Volte para a aba **Conversation** e faça o merge do pull request.
+1. Com o pull request mesclado, a Mona já deve estar verificando seu trabalho. Dê um momento a ela e fique de olho nos comentários. Você a verá responder com informações de progresso e a próxima lição.

@@ -21,7 +21,7 @@ jobs:
     uses: skills/exercise-toolkit/.github/workflows/start-exercise.yml@v0.8.1
     with:
       exercise-title: "Secure your Repository's Supply Chain"
-      intro-message: "Let's explore how to secure your repository's supply chain, understand dependencies in your environment, and find vulnerabilities in those dependencies and patch them. 💻✨"
+      intro-message: "Vamos explorar como proteger a cadeia de suprimentos do seu repositório, entender as dependências do seu ambiente, encontrar vulnerabilidades nessas dependências e corrigi-las. 💻✨"
 
   post_next_step_content:
     name: Post next step content
